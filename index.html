@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CUDO VISUALS — portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#">CUDO VISUALS</a>
+      <nav>
+        <a href="#arx" data-t="arx"></a><a href="#int" data-t="int"></a
+        ><a href="#contact" data-t="contact"></a>
+        <span class="lang"
+          ><button data-l="uz">UZ</button><button data-l="ru">RU</button
+          ><button data-l="en">EN</button></span
+        >
+      </nav>
+    </header>
+    <div class="hero">
+      <div>
+        <h1>CUDO VISUALS</h1>
+        <p data-t="sub"></p>
+      </div>
+    </div>
+    <main>
+      <section id="arx">
+        <h2 data-t="arx"></h2>
+        <div class="grid" data-p="arx"></div>
+      </section>
+      <section id="int">
+        <h2 data-t="int"></h2>
+        <div class="grid" data-p="int"></div>
+        <p class="empty" data-t="soon"></p>
+      </section>
+    </main>
+    <footer id="contact">
+      <h2 data-t="contact"></h2>
+      <div class="links">
+        <!-- KONTAKTLAR: href="#" o‘rniga o‘z havolangizni yozing -->
+        <a href="#" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" target="_blank" rel="noopener">Behance</a>
+        <a href="https://t.me/Abdumavlon_712" target="_blank" rel="noopener"
+          >Telegram</a
+        >
+      </div>
+    </footer>
+    <dialog id="view">
+      <img alt="" />
+      <p id="cap"></p>
+      <button id="x" aria-label="Close">×</button
+      ><button id="p" aria-label="Previous">‹</button
+      ><button id="n" aria-label="Next">›</button>
+    </dialog>
+    <script src="data.js"></script>
+    <script src="config.js"></script>
+    <script src="cloud.js"></script>
+    <script src="script.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>
