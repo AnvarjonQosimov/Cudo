@@ -21,10 +21,10 @@ select
 
 create policy "admin insert" on public.site for insert to authenticated
 with
-    check ((auth.jwt () - > > 'email') = 'admin@example.com');
+    check ((auth.jwt () - > > 'email') = 'anvarqosimov153@gmail.com');
 
 create policy "admin update" on public.site for
-update to authenticated using ((auth.jwt () - > > 'email') = 'admin@example.com');
+update to authenticated using ((auth.jwt () - > > 'email') = 'anvarqosimov153@gmail.com');
 
 insert into
     storage.buckets (id, name, public)
@@ -35,5 +35,5 @@ create policy "admin upload" on storage.objects for insert to authenticated
 with
     check (
         bucket_id = 'images'
-        and (auth.jwt () - > > 'email') = 'admin@example.com'
+        and (auth.jwt () - > > 'email') = 'anvarqosimov153@gmail.com'
     );
