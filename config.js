@@ -1,6 +1,6 @@
-// Данные из Supabase (см. setup.sql). Пока поля пустые, сайт работает только в этом браузере.
+// Подключение к Supabase. Secret key сюда не вставлять.
 window.CUDO_CONFIG = {
-  url: "", // Project URL, например https://abcd.supabase.co
-  key: "", // Publishable key (sb_publishable_...). НИКОГДА не вставляйте secret / service_role
-  email: "", // email администратора, созданного в Authentication → Users
+  url: "https://mhbckcnihwhitaxkwlqf.supabase.co",
+  key: "sb_publishable_mMBNBKDjgByLaKI9qwUy9Q_UeuIbQeN",
+  email: "anvarqosimov153@gmail.com",
 };
